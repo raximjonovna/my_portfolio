@@ -1,0 +1,99 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Men haqimda",
+    "skills": "Ko'nikmalar",
+    "projects": "Loyihalar",
+    "experience": "Tajriba",
+    "services": "Xizmatlar",
+    "contact": "Bog'lanish"
+  },
+  "footer": {
+    "description": "Frontend va dizayn sohasidagi kreativ yechimlar bilan sizga foydali va zamonaviy tajriba yarataman.",
+    "rights": "Barcha huquqlar himoyalangan.",
+    "backToTop": "Yuqoriga"
+  },
+  "hero": {
+    "greeting": "Salom! Men",
+    "name": "Ezoza",
+    "role": "Frontend dasturchi",
+    "description": "Men veb-saytlar va interaktiv interfeyslarni yarataman, foydalanuvchi tajribasini yuksaltirishga e'tibor qarataman.",
+    "viewProjects": "Loyihalarni ko'rish",
+    "contactMe": "Bog'lanish",
+    "downloadCV": "CV yuklab olish"
+  },
+  "about": {
+    "title": "Men haqimda",
+    "subtitle": "Dizayn va texnologiya o'rtasidagi uyg'unlikni yarataman.",
+    "age": "Yosh",
+    "years": "yosh",
+    "started": "Boshlagan yili",
+    "goals": "Maqsadlar",
+    "future": "Kelajagim",
+    "aboutText": "Men veb-ilovalarni ishlab chiquvchiman. Foydalanuvchi tajribasiga yo'naltirilgan, tezkor va zamonaviy interfeyslarni yaratishni yaxshi ko'raman.",
+    "goalsText": "Ustozlar va mijozlar uchun sifatli, chiroyli va funksional mahsulotlarni yaratish.",
+    "futureText": "Kelajakda yanada kuchli full-stack va product mindset tajribasiga ega bo'lishni maqsad qilaman."
+  },
+  "skills": {
+    "title": "Ko'nikmalar",
+    "subtitle": "Mening asosiy texnologiyalarim va amaliy tajribam."
+  },
+  "projects": {
+    "title": "Loyihalar",
+    "subtitle": "Mening yaratgan va faol ishlayotgan ishlanmalarim.",
+    "search": "Qidiruv",
+    "all": "Barchasi",
+    "noProjects": "Hech qanday loyiha topilmadi.",
+    "viewDetails": "Batafsil",
+    "liveDemo": "Live demo",
+    "github": "GitHub",
+    "status": {
+      "active": "Faol",
+      "completed": "Yakunlangan",
+      "paused": "To'xtatilgan"
+    }
+  },
+  "experience": {
+    "title": "Tajriba",
+    "subtitle": "Men rivojlanish va ish tajribam bilan tanishing."
+  },
+  "services": {
+    "title": "Xizmatlar",
+    "subtitle": "Mijozlarga samarali va zamonaviy veb-yechimlar taqdim etaman."
+  },
+  "contact": {
+    "title": "Bog'lanish",
+    "subtitle": "Menga xabar yuboring yoki loyihangiz haqida gaplashaylik.",
+    "name": "Ismingiz",
+    "email": "Elektron pochta",
+    "message": "Xabar",
+    "send": "Yuborish",
+    "notConfigured": "Formani yuborish uchun elektron pochta yoki xizmat sozlanmagan.",
+    "success": "Xabaringiz muvaffaqiyatli yuborildi."
+  },
+  "stats": {
+    "projects": "Loyihalar",
+    "technologies": "Texnologiyalar",
+    "completed": "Yakunlangan",
+    "active": "Faol",
+    "years": "Yillar"
+  },
+  "admin": {
+    "login": "Kirish",
+    "dashboard": "Boshqaruv paneli",
+    "profile": "Profil",
+    "skills": "Ko'nikmalar",
+    "projects": "Loyihalar",
+    "experience": "Tajriba",
+    "services": "Xizmatlar",
+    "contact": "Bog'lanish",
+    "settings": "Sozlamalar",
+    "save": "Saqlash",
+    "add": "Qo'shish",
+    "delete": "O'chirish",
+    "demoMode": "Demo rejim: ma'lumotlar localStorage da saqlanadi.",
+    "logout": "Chiqish",
+    "username": "Foydalanuvchi nomi",
+    "password": "Parol"
+  }
+}

@@ -1,0 +1,98 @@
+ 
+{
+  "nav": {
+    "home": "Home",
+    "about": "About me",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "footer": {
+    "description": "I create modern, user-friendly digital experiences with clean frontend development.",
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  },
+  "hero": {
+    "greeting": "Hello! I am",
+    "name": "Ezoza",
+    "role": "Frontend Developer",
+    "description": "I build modern websites and interactive interfaces with a focus on usability and responsive design.",
+    "viewProjects": "View projects",
+    "contactMe": "Contact me",
+    "downloadCV": "Download CV"
+  },
+  "about": {
+    "title": "About me",
+    "subtitle": "I combine design thinking with modern technology.",
+    "age": "Age",
+    "years": "years",
+    "started": "Started",
+    "goals": "Goals",
+    "future": "Future",
+    "aboutText": "I am a web developer passionate about creating modern, fast, and user-friendly interfaces.",
+    "goalsText": "To create useful, beautiful, and functional products for clients and users.",
+    "futureText": "I aim to improve my skills and grow in the field of web development."
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "My core technologies and practical skills."
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Explore the projects I have created and continue to develop.",
+    "search": "Search",
+    "all": "All",
+    "noProjects": "No projects found.",
+    "viewDetails": "View details",
+    "liveDemo": "Live demo",
+    "github": "GitHub",
+    "status": {
+      "active": "Active",
+      "completed": "Completed",
+      "paused": "Paused"
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "Explore my learning journey and practical experience."
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "I provide clients with effective and modern web solutions."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Send me a message or tell me about your project.",
+    "name": "Your name",
+    "email": "Email address",
+    "message": "Message",
+    "send": "Send",
+    "notConfigured": "The contact form has not been configured yet.",
+    "success": "Your message has been sent successfully.",
+    "empty": "Contact details will appear after the admin adds them."
+  },
+  "stats": {
+    "projects": "Projects",
+    "technologies": "Technologies",
+    "completed": "Completed",
+    "active": "Active",
+    "years": "Years"
+  },
+  "admin": {
+    "login": "Login",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "services": "Services",
+    "contact": "Contact",
+    "settings": "Settings",
+    "save": "Save",
+    "add": "Add",
+    "delete": "Delete",
+    "demoMode": "Demo mode: data is saved in localStorage.",
+    "logout": "Logout",
+    "username": "Username",
+    "password": "Password"
+  }
+}
